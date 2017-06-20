@@ -1,5 +1,7 @@
 Welcome to the build-ze17ung wiki!
 
+To setup this project you'll need a [dotenv file](https://github.com/elmariachi111/build-ze17ung/wiki/.env-file)
+
 Crawling libraries
 ---
 http://80legs.com/pricing/
